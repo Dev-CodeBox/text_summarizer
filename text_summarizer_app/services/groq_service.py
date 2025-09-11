@@ -14,7 +14,7 @@ def summarize_with_groq(text: str, tone: str, length: str) -> str:
         prompt = f"Give a {length}, {tone} summary of the following:\n\n{text}"
 
         payload = {
-            "model": "llama3-8b-8192",
+            "model": "llama-3.1-8b-instant",  # ✅ Free + instant mode
             "messages": [
                 {"role": "system", "content": "You are a helpful summarizer."},
                 {
